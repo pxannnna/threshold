@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf8f5;
+  --foreground: #1c1917;
+  --sage: #87a96b;
+  --warm-yellow: #c9a227;
+  --dusty-rose: #c17f7f;
+  --deep-red: #8b2635;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+/* Sensory level colours */
+.sensory-low {
+  background-color: #87a96b;
+  color: #1c1917;
+}
+.sensory-medium {
+  background-color: #c9a227;
+  color: #1c1917;
+}
+.sensory-high {
+  background-color: #c17f7f;
+  color: #fff;
+}
+.sensory-extreme {
+  background-color: #8b2635;
+  color: #fff;
+}
+
+/* Captions page dark mode */
+.captions-page {
+  background: #0f0f0f;
+  color: #fff;
+}
